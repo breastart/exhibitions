@@ -1,0 +1,22 @@
+{
+  "personal": [
+    { "year": "2026", "title": "Я хочу бачити світло", "place": "Flowerbed Gallery", "city": "Київ" },
+    { "year": "2025", "title": "Невразлива, бо оголена", "place": "Annco Gallery", "city": "Київ" },
+    { "year": "2025", "title": "Мозаїка емоцій", "place": "власна майстерня (art space)", "city": "Київ" },
+    { "year": "2024", "title": "Перформативна сутність", "place": "art space «Анжела»", "city": "Київ" }
+  ],
+  "group": [
+    { "year": "2025", "title": "MLYN ART FAIR", "place": "Mlyn design hub", "city": "Київ" },
+    { "year": "2025", "title": "MANY VOICES. Голоси молодих українських художників", "place": "Octo Galerie / Artist Development Hub", "city": "Київ" },
+    { "year": "2025", "title": "Ідентичність і різноманіття", "place": "Annco Gallery", "city": "Київ" },
+    { "year": "2025", "title": "Вільні стіни", "place": "Flowerbed Gallery / арт-простір TLOOM", "city": "Київ" },
+    { "year": "2025", "title": "Творчі ритми", "place": "Центральний будинок художника", "city": "Київ" },
+    { "year": "2025", "title": "Весна та крила", "place": "bb.artgallery.od", "city": "Одеса" },
+    { "year": "2025", "title": "Фрагменти", "place": "галерея Eye Sea", "city": "Київ" },
+    { "year": "2024", "title": "Художній всесвіт: стилі, техніки, емоції", "place": "галерея «Глобус»", "city": "Київ" },
+    { "year": "2024", "title": "Покоління війни. Третій рік", "place": "KIC Budo Tomović", "city": "Подгориця, Чорногорія" },
+    { "year": "2024", "title": "Фентезі", "place": "Modi Art&Wine Gallery", "city": "Київ" },
+    { "year": "2024", "title": "Покоління війни. Третій рік", "place": "street art, ЦПКіВ", "city": "Київ" },
+    { "year": "2024", "title": "Аматор від слова «любов»", "place": "Modi Art&Wine Gallery", "city": "Київ" }
+  ]
+}
